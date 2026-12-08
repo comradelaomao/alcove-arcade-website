@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Inquiries | The Alcove Restro &amp; Gaming</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="marquee-strip" aria-label="Arcade and venue highlights">
+    <div class="container marquee-inner">
+      <span>LOCATION &amp; HOURS &bull; SHASTRI NAGAR</span>
+      <span>OPEN 11:00 AM &ndash; 11:00 PM DAILY</span>
+      <span>HAPPY HOURS: 2:00 PM &ndash; 5:00 PM</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-lockup">
+        <span class="brand-main">THE ALCOVE</span>
+        <span class="brand-sub">RESTRO &amp; GAMING</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        START
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu &amp; Gaming</a>
+        <a href="about.html">About &amp; Space</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-banner">
+      <div class="container">
+        <p class="arcade-tag">VISIT OR INQUIRE</p>
+        <h1>Address, Hours &amp; Booking Inquiry</h1>
+        <p>Find us in Shastri Nagar, Ghaziabad, check daily timings, or submit a quick table/gaming inquiry.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="arcade-panel">
+          <span class="badge badge-cyan">VENUE INFO</span>
+          <h2>The Alcove Restro &amp; Gaming</h2>
+          <dl class="info-list">
+            <div>
+              <dt>Address</dt>
+              <dd>2nd Floor, SI - 8A, Block I, Shastri Nagar, Ghaziabad, UP 201002</dd>
+            </div>
+            <div>
+              <dt>Opening Hours</dt>
+              <dd>11:00 AM &ndash; 11:00 PM Daily</dd>
+            </div>
+            <div>
+              <dt>Happy Hours</dt>
+              <dd>2:00 PM &ndash; 5:00 PM Daily</dd>
+            </div>
+            <div>
+              <dt>Contact Number</dt>
+              <dd>081305 XXXXX</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="arcade-panel">
+          <span class="badge badge-magenta">QUICK FORM</span>
+          <h2>Send an Inquiry or Slot Request</h2>
+          <form id="inquiry-form" class="arcade-form" novalidate>
+            <div class="field">
+              <label for="player-name">Your Name</label>
+              <input id="player-name" name="playerName" type="text" placeholder="Enter your name" required />
+            </div>
+
+            <div class="field">
+              <label for="player-phone">Phone / Contact Note</label>
+              <input id="player-phone" name="playerPhone" type="text" placeholder="Optional phone or callback note" />
+            </div>
+
+            <div class="field">
+              <label for="interest-select">Preferred Activity</label>
+              <select id="interest-select" name="interest">
+                <option value="Arcade, Pool &amp; Snooker">Arcade, Pool &amp; Snooker</option>
+                <option value="Food &amp; Drinks">Food &amp; Drinks</option>
+                <option value="Happy Hours (2:00 PM &ndash; 5:00 PM)">Happy Hours (2:00 PM &ndash; 5:00 PM)</option>
+                <option value="Group Table &amp; Games">Group Table &amp; Games</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="visit-details">Time / Group Notes</label>
+              <textarea
+                id="visit-details"
+                name="visitDetails"
+                rows="3"
+                placeholder="Example: 3 players around 3:30 PM during Happy Hours"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-cyan">Submit Inquiry</button>
+          </form>
+
+          <div id="inquiry-status" class="status-banner" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>The Alcove Restro &amp; Gaming</strong>
+        <p>2nd Floor, SI - 8A, Block I, Shastri Nagar, Ghaziabad, UP 201002 &bull; Open 11:00 AM &ndash; 11:00 PM Daily</p>
+      </div>
+      <p class="footer-disclaimer">Student web development project for educational demonstration purposes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
