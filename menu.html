@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu &amp; Gaming | The Alcove Restro &amp; Gaming</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="marquee-strip" aria-label="Arcade and venue highlights">
+    <div class="container marquee-inner">
+      <span>POWER-UP MENU &amp; TABLE ACTION</span>
+      <span>HAPPY HOURS: 2:00 PM &ndash; 5:00 PM</span>
+      <span>OPEN 11:00 AM &ndash; 11:00 PM DAILY</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-lockup">
+        <span class="brand-main">THE ALCOVE</span>
+        <span class="brand-sub">RESTRO &amp; GAMING</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        START
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu &amp; Gaming</a>
+        <a href="about.html">About &amp; Space</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-banner">
+      <div class="container">
+        <p class="arcade-tag">LOADOUT &amp; REFRESHMENTS</p>
+        <h1>Menu, Happy Hours &amp; Gaming</h1>
+        <p>Switch categories below to explore arcade, pool, and snooker options alongside food, drinks, and Happy Hours.</p>
+
+        <div class="filter-controls" role="group" aria-label="Filter offerings">
+          <button type="button" class="filter-chip active" data-filter="all">All</button>
+          <button type="button" class="filter-chip" data-filter="gaming">Arcade, Pool &amp; Snooker</button>
+          <button type="button" class="filter-chip" data-filter="food-drinks">Food &amp; Drinks</button>
+          <button type="button" class="filter-chip" data-filter="happy-hours">Happy Hours (2&ndash;5 PM)</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card-grid" id="offerings-list">
+          <article class="arcade-panel offering-card" data-category="gaming">
+            <span class="badge badge-cyan">ARCADE</span>
+            <h3>Arcade Sessions</h3>
+            <p>Quick-fire arcade action great for head-to-head matchups and high-score bragging rights with friends.</p>
+            <p class="slot-meta">Daily: 11:00 AM &ndash; 11:00 PM</p>
+          </article>
+
+          <article class="arcade-panel offering-card" data-category="gaming">
+            <span class="badge badge-cyan">POOL</span>
+            <h3>Pool Tables</h3>
+            <p>Casual frames and friendly rivalries on pool tables inside a comfortable lounge setting.</p>
+            <p class="slot-meta">Walk-ins &amp; Slot Inquiries</p>
+          </article>
+
+          <article class="arcade-panel offering-card" data-category="gaming">
+            <span class="badge badge-cyan">SNOOKER</span>
+            <h3>Snooker</h3>
+            <p>Steady shots and tactical breaks for solo practice, pairs, or group hangouts.</p>
+            <p class="slot-meta">Daily: 11:00 AM &ndash; 11:00 PM</p>
+          </article>
+
+          <article class="arcade-panel offering-card" data-category="food-drinks">
+            <span class="badge badge-magenta">FOOD</span>
+            <h3>Restro Bites &amp; Plates</h3>
+            <p>Hot snacks and restro favourites served to keep your crew fed between game rounds.</p>
+            <p class="slot-meta">Lounge &amp; Dine-In</p>
+          </article>
+
+          <article class="arcade-panel offering-card" data-category="food-drinks">
+            <span class="badge badge-magenta">DRINKS</span>
+            <h3>Drinks &amp; Refreshments</h3>
+            <p>Chilled coolers, coffees, and drinks to pair with afternoon breaks or evening tables.</p>
+            <p class="slot-meta">Served All Day Until 11:00 PM</p>
+          </article>
+
+          <article class="arcade-panel offering-card" data-category="happy-hours">
+            <span class="badge badge-amber">HAPPY HOURS</span>
+            <h3>Daily Happy Hours Window</h3>
+            <p>Drop by between 2:00 PM and 5:00 PM every day to enjoy Happy Hours offerings with your group.</p>
+            <p class="slot-meta">2:00 PM &ndash; 5:00 PM Daily</p>
+          </article>
+        </div>
+
+        <div class="callout-banner">
+          <div>
+            <h2>Ready to lock in a time?</h2>
+            <p>Send a table or gaming slot inquiry on our contact page.</p>
+          </div>
+          <a href="contact.html" class="btn btn-cyan">Go to Contact</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>The Alcove Restro &amp; Gaming</strong>
+        <p>2nd Floor, SI - 8A, Block I, Shastri Nagar, Ghaziabad, UP 201002 &bull; Happy Hours: 2:00 PM &ndash; 5:00 PM</p>
+      </div>
+      <p class="footer-disclaimer">Student web development project for educational demonstration purposes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
